@@ -1,0 +1,7 @@
+{
+  "name": "YatraCab",
+  "description": "A premium ride-booking application with AI assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
